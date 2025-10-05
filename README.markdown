@@ -22,6 +22,7 @@ This project is a test automation framework built using **Selenium WebDriver**, 
 To run the tests, use the following Maven command:
 ```bash
 mvn test -Dbrowser=chrome
+mvn test -DsuiteXmlFile=testng.xml -Dbrowser=chrome
 ```
 - The `-Dbrowser=chrome` flag specifies the browser (currently supports Chrome).
 - WebDriverManager automatically downloads and configures the appropriate ChromeDriver version.
@@ -39,4 +40,5 @@ mvn test -Dbrowser=chrome
 
 ## Scope for Improvement
 - **Parallel Execution**: Add support for running tests in parallel to reduce execution time.
+- **Edited** Parallel Execution is also done
 - **Environment Configuration**: Implement an `.env` file to manage environment-specific configurations (e.g., URLs, credentials).

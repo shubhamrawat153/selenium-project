@@ -3,8 +3,8 @@ Feature: User send messages to recruiters
   Background:
     Given user is on login page
 
-  Scenario: Successful login with valid credentials
-    When user enters username "people8@yopmail.com" and password "Automation@123"
+  Scenario: Successful send message to recruiters and validates jobs
+    When user enters username "people14@yopmail.com" and password "Automation@123"
     And user clicks on login button
     And user send message to recruiter
     Then verify typed message

@@ -15,13 +15,7 @@ public abstract class Base {
     private WebDriverWait wait;
     protected SoftAssert softAssert = new SoftAssert();
     public Actions actions ;
-    protected void verifyEquals(String actual, String expected, String message) {
-        softAssert.assertEquals(actual, expected, message);
-    }
 
-    public void assertAll() {
-        softAssert.assertAll();
-    }
     // Constructor
     public Base(WebDriver driver) {
         this.driver = driver;
